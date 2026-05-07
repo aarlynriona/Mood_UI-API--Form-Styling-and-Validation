@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mood-Based UI</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="mood-body">
+
+    <header class="main-header">
+        <div class="header-content">
+            <h1>🌈 Mood-Based UI Experience</h1>
+            <p>Where <span class="highlight">Emotion</span> defines the Interface.</p>
+            <div class="button-container">
+                <button id="mood-shifter" class="interactive-btn">✨ Shift the Vibe</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="content-wrapper">
+        <!-- Vision Section -->
+        <section class="card vision-card">
+            <div class="flex-container">
+                <div class="text-block">
+                    <h2>The Vision</h2>
+                    <p>This project explores how digital environments can visually align with the human psyche through <strong>luminance, saturation, and contrast</strong>.</p>
+                </div>
+                <div class="goal-tag">
+                    <h4>Project Goal</h4>
+                    <p>"Creating interfaces that don't just function, but feel."</p>
+                </div>
+            </div>
+        </section>
+
+       
+        <div class="mood-grid">
+            <div class="mood-item happy"><div class="emoji">😊</div><h3>Happy</h3><div class="bar"></div><p>Warmth and high-energy.</p></div>
+            <div class="mood-item sad"><div class="emoji">😢</div><h3>Sad</h3><div class="bar"></div><p>Cool and reflective tones.</p></div>
+            <div class="mood-item chill"><div class="emoji">😎</div><h3>Chill</h3><div class="bar"></div><p>Balanced serene greens.</p></div>
+            <div class="mood-item angry"><div class="emoji">😡</div><h3>Angry</h3><div class="bar"></div><p>Urgent alert red.</p></div>
+            <div class="mood-item excited"><div class="emoji">🤩</div><h3>Excited</h3><div class="bar"></div><p>Electric purples.</p></div>
+            <div class="mood-item surprised"><div class="emoji">😲</div><h3>Surprised</h3><div class="bar"></div><p>Impactful orange.</p></div>
+        </div>
+
+     
+        <section class="form-section">
+            <div class="card">
+                <h2 style="text-align: center;">Share Your Vibe</h2>
+                <form id="mood-form" novalidate>
+                    <div class="form-group">
+                        <label for="username">Your Name</label>
+                        <input type="text" id="username" placeholder="e.g. Aarlyn" required>
+                        <span class="error-message">Please enter your name.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="user-mood">Current Mood</label>
+                        <select id="user-mood" required>
+                            <option value="" disabled selected>Select a mood...</option>
+                            <option value="happy">Happy 😊</option>
+                            <option value="sad">Sad 😢</option>
+                            <option value="chill">Chill 😎</option>
+                            <option value="angry">Angry 😡</option>
+                            <option value="excited">Excited 🤩</option>
+                            <option value="surprised">Surprised 😲</option>
+                        </select>
+                        <span class="error-message">Please select a mood.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Thought</label>
+                        <textarea id="message" rows="3" placeholder="What's on your mind?" required></textarea>
+                        <span class="error-message">Minimum 10 characters required.</span>
+                    </div>
+                    <button type="submit" class="interactive-btn" style="width: 100%;">Submit Vibe</button>
+                </form>
+                <div id="form-success" class="success-note">✨ Your vibe has been cast into the digital ether!</div>
+            </div>
+        </section>
+
+    
+        <section class="api-section">
+            <div class="card">
+                <h2 style="text-align: center;">Community Mood Logs</h2>
+                <div id="api-container" class="api-grid">
+                    <p class="loading">Fetching latest vibes from API...</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="fun-footer">
+        <div class="status-badge">System Mood: Highly Inspired ✨</div>
+        <p class="signature">Made with ❤️ by <span>Aarlyn Riona</span> • 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
